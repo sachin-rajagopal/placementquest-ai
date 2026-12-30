@@ -1,24 +1,39 @@
 # PlacementQuest AI
 
-PlacementQuest AI — placement readiness for students: skill check, skill roadmap, daily aptitude, resume converter, LinkedIn/GitHub rating.
+Placement readiness guidance for students, created by Sachin Rajagopal.
 
-**Live site:** https://sachin-rajagopal.github.io/placementquest-ai/
+## Problem
+
+Students preparing for campus placements often do not know which skills to improve first, how to practise aptitude regularly, or how their resume and LinkedIn/GitHub profiles present them. PlacementQuest AI brings these self-checks together in one simple web tool.
 
 ## Features
 
 - **Skill check** — assess your current placement readiness and identify strengths and gaps.
 - **Skill roadmap** — a structured path for building the skills you need, step by step.
-- **Daily aptitude** — short daily aptitude practice to build speed and accuracy for placement tests.
+- **Daily aptitude** — short daily aptitude practice for placement tests.
 - **Resume converter** — convert and improve your resume for placement applications.
-- **LinkedIn/GitHub rating** — review and rate your LinkedIn and GitHub profiles so they present you well to recruiters.
+- **LinkedIn/GitHub rating** — review and rate your LinkedIn and GitHub profiles.
 
-## Honest note
+PlacementQuest AI is a rule-based guidance tool. Its checks, ratings, and recommendations follow fixed rules and heuristics. It does not guarantee a job, an interview, or placement; use it as a study and self-assessment aid.
 
-PlacementQuest AI is a rule-based guidance tool. Its checks, ratings, and recommendations follow fixed rules and heuristics — it is not a guarantee of a job, an interview, or placement. Your results depend on your own preparation and effort; use this tool as a study and self-assessment aid, not as a promise of employment.
+## Tech used
 
-## Author
+- HTML
+- CSS
+- JavaScript
 
-Created by **Sachin Rajagopal**.
+## Live/demo link
 
-- Portfolio: https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
-- GitHub: https://github.com/sachin-rajagopal
+- Live site: https://sachin-rajagopal.github.io/placementquest-ai/
+
+## How to run
+
+1. Open the live link above in any browser — no installation is needed.
+2. Or clone this repository and open `index.html` in your browser:
+
+```bash
+git clone https://github.com/sachin-rajagopal/placementquest-ai.git
+cd placementquest-ai
+```
+
+Then open `index.html`.
